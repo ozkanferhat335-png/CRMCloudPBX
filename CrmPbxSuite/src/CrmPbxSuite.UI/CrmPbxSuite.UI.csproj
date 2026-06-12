@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>CrmPbxSuite</AssemblyName>
+    <RootNamespace>CrmPbxSuite.UI</RootNamespace>
+    <OutputType>WinExe</OutputType>
+    <ApplicationIcon>Resources\app.ico</ApplicationIcon>
+    <StartupObject>CrmPbxSuite.UI.Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CrmPbxSuite.Core\CrmPbxSuite.Core.csproj" />
+    <ProjectReference Include="..\CrmPbxSuite.Business\CrmPbxSuite.Business.csproj" />
+    <ProjectReference Include="..\CrmPbxSuite.Telephony\CrmPbxSuite.Telephony.csproj" />
+    <ProjectReference Include="..\CrmPbxSuite.Reporting\CrmPbxSuite.Reporting.csproj" />
+  </ItemGroup>
+</Project>
